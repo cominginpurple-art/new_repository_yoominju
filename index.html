@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAPA KRISTIN Moving Poster</title>
+    <!-- 1. Reset CSS : 브라우저 기본 스타일 초기화 -->
+    <link rel="stylesheet" href="./style/reset.css" />
+    <!-- 2. Main CSS : 우리가 작성한 디자인 적용 -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- 4. My JavaScript : 우리가 작성한 스크립트 코드 연결 -->
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="poster">
+      <!-- 배경 -->
+      <div class="background"></div>
+
+      <!-- 장식 오브젝트 -->
+      <div class="objects">
+        <img src="assets/wave/black.png" class="wave" />
+        <img src="assets/drop/black.png" class="drop drop1" />
+        <img src="assets/drop/round.png" class="drop drop2" />
+        <img src="assets/heart/black.png" class="heart" />
+        <img src="assets/star/black.png" class="star star1" alt="" />
+        <img src="assets/star/black.png" class="star star2" alt="" />
+        <img src="assets/star/black.png" class="star star3" alt="" />
+        <img src="assets/star/black.png" class="star star4" alt="" />
+        <img src="assets/star/black.png" class="star star5" alt="" />
+      </div>
+
+      <!-- 모델 영역 -->
+      <section class="model-section">
+        <div class="model-wrap">
+          <!-- 고정 모델 이미지 -->
+          <img
+            src="assets/model/base.png"
+            class="model"
+            alt="Teary Black model"
+          />
+
+          <!-- 움직이는 눈 레이어 -->
+          <img
+            src="assets/eyes/aligned/open.png"
+            id="eye-frame"
+            class="eye-frame"
+            alt=""
+          />
+
+          <!-- 눈 강조 프레임 -->
+          <div class="eye-box">
+            <span aria-hidden="true">+</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 렌즈 팝업창 -->
+      <div class="lens-window">
+        <div class="window-bar">
+          <span>● ● ●</span>
+
+          <span>×</span>
+        </div>
+
+        <div class="window-content">
+          <img src="assets/lens/black.png" alt="Teary Black lens" />
+          <p>Teary Black</p>
+        </div>
+      </div>
+
+      <!-- 오른쪽 정보 영역 -->
+      <section class="information">
+        <div class="hero-title-area">
+          <div class="brand-mark">
+            <span>HAPA KRISTIN</span><sup>®</sup>
+            <div class="brand-underline"></div>
+          </div>
+
+          <div class="title-wrap">
+            <svg
+              class="title-orbit"
+              viewBox="0 0 900 320"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient
+                  id="orbitStroke"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="rgba(178,160,226,0.18)" />
+                  <stop offset="25%" stop-color="rgba(178,160,226,0.65)" />
+                  <stop offset="55%" stop-color="rgba(178,160,226,0.14)" />
+                  <stop offset="78%" stop-color="rgba(178,160,226,0.55)" />
+                  <stop offset="100%" stop-color="rgba(178,160,226,0.18)" />
+                </linearGradient>
+              </defs>
+              <ellipse cx="450" cy="160" rx="400" ry="110"></ellipse>
+            </svg>
+
+            <h1 class="main-title">
+              <span>Stay Pretty</span>
+              <span>Kristin 1Day</span>
+            </h1>
+
+            <p class="sub-title">One blink, a different you.</p>
+
+            <img src="assets/heart_lock_purple.png" alt="" class="title-lock" />
+            <div class="title-sparkle">✦</div>
+          </div>
+        </div>
+
+        <!-- 렌즈 선택 영역 -->
+        <div class="color-panel">
+          <div class="color-list">
+            <button class="color-button active" id="black-button">
+              <img src="assets/lens/black.png" alt="" />
+              <span>Teary Black</span>
+            </button>
+
+            <button class="color-button" disabled>
+              <img src="assets/lens/beige.png" alt="" />
+              <span>Sweet Beige</span>
+            </button>
+
+            <button class="color-button" disabled>
+              <img src="assets/lens/green.png" alt="" />
+              <span>Lucky Green</span>
+            </button>
+
+            <button class="color-button" disabled>
+              <img src="assets/lens/pink.png" alt="" />
+              <span>Baby Pink</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-panel">
+          <img
+            class="detail-eye"
+            src="assets/eyes/detail-black.jpg"
+            alt="Teary Black lens close-up"
+          />
+          <div class="product-content">
+            <h2>Teary Black</h2>
+            <p class="korean-name">티어리 블랙</p>
+            <p class="description">
+              눈빛을 또렷하고 촉촉하게 만들어주는<br />차분한 딥 블랙 렌즈
+            </p>
+            <div class="specs">
+              <div>
+                DIA<strong>14.2 <small>mm</small></strong>
+              </div>
+              <div>
+                BC<strong>8.7 <small>mm</small></strong>
+              </div>
+              <div>
+                WATER<strong>55 <small>%</small></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 하단 움직이는 텍스트 -->
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>STAY PRETTY ♡ STAY KRISTIN</span>
+            <span>✦ SEE VARIETY</span>
+            <span>✧ SEE VIBES</span>
+            <span>✦ SEE CLEARLY</span>
+            <span>✧ ONE BLINK, A DIFFERENT YOU.</span>
+          </div>
+
+          <div class="marquee-group" aria-hidden="true">
+            <span>STAY PRETTY ♡ STAY KRISTIN</span>
+            <span>✦ SEE VARIETY</span>
+            <span>✧ SEE VIBES</span>
+            <span>✦ SEE CLEARLY</span>
+            <span>✧ ONE BLINK, A DIFFERENT YOU.</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
